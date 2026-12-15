@@ -93,3 +93,8 @@ lunna-haute-joaillerie/
 *Nota Acadêmica: Projeto demonstrativo desenvolvido para fins educacionais e de portfólio; não representa uma oferta comercial real.*
 
 Desenvolvido com dedicação e precisão estética por **Stefany Mazzei**
+
+[![Email](https://img.shields.io/badge/Email-stefanymsc64%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:stefanymsc64@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-(11)%2097486--6465-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5511974866465)
+
+</div>
